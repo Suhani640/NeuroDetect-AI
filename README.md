@@ -19,5 +19,3 @@ AI-powered neurological disorder screening platform.
 - Vite
 - AI/ML Integration
 
-## Live Demo
-https://neuro-scan-insights--suhanipatel2612.replit.app
